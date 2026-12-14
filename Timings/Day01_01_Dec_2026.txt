@@ -5,5 +5,5 @@
 1. Linux commands
 2. git
 3. AWS
-4. Docker
-5. Kuberneties 
+4. Docke
+5. Kuberneties k8s
