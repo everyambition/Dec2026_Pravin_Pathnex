@@ -1,0 +1,9 @@
+# What I did today
+# Attended todays session
+# Understand complete roadmap and journey or class.
+# In complete journey we will see topics below :
+1. Linux commands
+2. git
+3. AWS
+4. Docker
+5. Kuberneties 
